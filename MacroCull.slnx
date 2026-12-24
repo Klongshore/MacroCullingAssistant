@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/MacroCull.App/MacroCull.App.csproj" />
+    <Project Path="src/MacroCull.Core/MacroCull.Core.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/MacroCull.Core.Tests/MacroCull.Core.Tests.csproj" />
+  </Folder>
+</Solution>
